@@ -1,0 +1,17 @@
+.env
+.env.local
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.venv/
+*.db
+backend/storage/
+frontend/e2e/screens/
+*.tsbuildinfo
+.DS_Store
+
+*.log
+add_photos01.py
+.env*
+!.env.example

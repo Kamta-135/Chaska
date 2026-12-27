@@ -1,0 +1,108 @@
+- Dahi Vada: BhargavVora, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dahi_Vada_(Dahi_Bhalla).jpg
+- Garlic Bread with Cheese: Petar Milošević, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Easter_breakfast_in_Serbia_(close-up).jpg
+- Choco Lava Cake: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Choco_Lava_Cake_Food_by_Ms_Pranjali_Kasambe_DSCN9802_(4).jpg
+- Chicken Zinger: Bahnfrend, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Zinger_Burger_Box_Hot_%26_Crispy,_KFC_Garden_City_Food_Court_WA,_2025_(03).jpg
+- Kadhi Pakoda: Nizil Shah, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kadhi_Pakoda_-_Mehsana_-_Gujarat_-_01.jpg
+- Tandoori Roti: Rajeeb Dutta, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tandoori_Roti-MB54.jpg
+- Schezwan Noodles: Preethi 10, CC0, https://commons.wikimedia.org/wiki/File:Schezwan_Prawn_Noodles.jpg
+- Avocado Toast: Sarah Stierch, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Avocado_toast_at_the_girl_%26_the_fig_-_Sarah_Stierch.jpg
+- Poha: Sanjay Acharya, aka Sanjay ach at en.wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Poha.jpg
+- Dal Tadka: Siya Bedi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dal_Tadka_And_Rice.JPG
+- Garlic Naan: Dr. Raju Kasambe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Garlic_Butter_Naan_Food_by_Ms_Ujwala_Kasambe_DSCN1136_(3).jpg
+- Rumali Roti: Sumit Surai, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Food-Rumali-Roti.jpg
+- Chole Bhature: Gaurav Dhwaj Khadka, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chole_Bhature_1.jpg
+- Poha Jalebi: Rhundet, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Poha_the_staple_breakfast_of_India,_with_Jalebi.jpg
+- Shrikhand: Secretlondon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Shrikhand_london_kastoori.jpg
+- Tiramisu: Daria YakovlevaMinor edits made by Subsidiary account, CC0, https://commons.wikimedia.org/wiki/File:Piece_of_tiramisu_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg
+- Masala Omelette: Nsachar22, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Masala_omelette_with_onion,_green_chilli_and_lemon_on_banana_leaf.jpg
+- Egg Fried Rice: Gaurav Dhwaj Khadka, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fried_Rice_with_Egg_and_Dalmote.jpg
+- Masala Chai: Sarkar Sayantan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Masala_Tea_-_2.jpg
+- Cappuccino: Shruti.shah, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cappuccino_coffee_in_ceramic_cup_04.jpg
+- Annapurna Dosa Corner: Dev Jadiya, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:South_Indian_food_at_Sambarpot,_Lajpat_Nagar_2,_New_Delhi.jpg
+- Rajwada Thali House: Niranjan.gohane, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rajasthani_Dish.jpg
+- Dragon Bowl: Jan Mark Holzer, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Quinoa_dish_-_China_Poblano.jpg
+- Green Fork: Bruce Emmerling, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_dish_of_broccoli.jpg
+- Roll Republic: Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Freshly_cooked_stuffed_cabbage_rolls_in_a_pot_on_a_wooden_table_ready_to_be_served_with_a_spoon.jpg
+- Juice Junction: Peggy Greb, Public domain, https://commons.wikimedia.org/wiki/File:Pumpkin_Pie.jpg
+- Egg-cellent: Gitika Gayan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Special_Chicken_Dish_-_My_cafe_restaurant_-_Meghalaya_DSC_008.jpg
+- North Indian: Ravi Dwivedi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chhole_Bhature_served_in_North_India.jpg
+- Healthy: formulatehealth, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Healthy_Food_-_Colourful_Fruit_and_Veg_-_50191699151.jpg
+- Kachori Chaat: Devika, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Kachori_chaat_(9246232760).jpg
+- Khichdi dish: Dkgohil, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Masala_Khichadi.jpg
+- Phirni dish: Hulobhai, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:This_is_a_picture_of_Indian_rice_pudding_or_firni_which_has_been_set_in_a_shallow_earthen_dish.Strands_of_saffron_and_chopped_almonds_and_pistachios_have_been_used_for_garnishing.jpg
+- Margherita dish: stef yau, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Baked-Alaska.jpg
+- Pizza dish: Telluride, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Deep_Dish_Pizza_PD.jpg
+- Aloo Tikki Burger: Neeraja foodie, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Aloo_tikki_burger_(homemade).jpg
+- Burger dish: Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Close-up_of_a_stuffed_burger_on_a_wooden_tray_with_a_side_dish_in_a_blurry_background.jpg
+- Peri Fries: Gpkp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fries_(Peri_Peri)_2026.jpg
+- Loaded Nachos: YKanchan07, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Veg_loaded_nachos_made_by_me.jpg
+- Oreo Shake: theimpulsivebuy, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Burger_King_Pumpkin_Spice_Oreo_Shake_(22940227122).jpg
+- Churma dish: Sourabh.biswas003, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:PXL_20260304_162154376.MP_Dal_Bati_Churma-_Traditional_Rajasthani_Dish.jpg
+- ki Sabzi: Mdsmds0, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pumpkin_Curry_(Kaddu_Ki_Sabzi).JPG
+- Butter Chicken: stu_spivack, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Chicken_makhani.jpg
+- Chicken Tikka: Satdeep Gill, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chicken_tikka_in_Araku_Valley,_Andhra_Pradesh_01.jpg
+- Rogan Josh: gahdjun, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Rogan_josh02.jpg
+- Gulab Jamun: Suyash.dwivedi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Two_Gulab_Jamun_in_a_plate_01.jpg
+- Fried Rice: Grendelkhan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pineapple_fried_rice_at_Banana_Leaf_in_Milpitas,_California.jpg
+- Veg Spring Rolls: YKanchan07, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Veg_spring_roll.jpg
+- Soup dish: Unknown, CC0, https://commons.wikimedia.org/wiki/File:Soup_Dish_MET_DP260336.jpg
+- Bowl dish: Unknown, CC0, https://commons.wikimedia.org/wiki/File:Dish,_alabaster_-_Museo_Egizio_Turin_P_795_p01.jpg
+- Detox Smoothie: [www.flickr.com/photos/michellzappa/ Michell Zappa], CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Teany_tea.jpg
+- with Curd: Engelbert Reineke, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F034157-0020,_Bonn,_Bundeskanzler_Brandt_empf%C3%A4ngt_Schauspieler_cropped.jpg
+- Toast dish: Andreas Ivarsson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Toast_skagen.jpg
+- Club Sandwich: Memm, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Club-sandwich.jpg
+- Chai dish: Ruth Ellison from Canberra, Australia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Chai_tow_kway.jpg
+- Falooda dish: Govindaraj Mahalakshmi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:-Falooda_-Dessert_-Cold_-Icecream_Parlor_-Indian_Dish_-Yammy.jpg
+- Waffle dish: Betsy Weber, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Waffle_Dessert,_Emeril%27s,_New_Orleans_April07.jpg
+- Roll dish: Takeaway, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Smoked_chicken_and_avocado_wrap.jpg
+- Falafel Wrap: Andy Li, CC0, https://commons.wikimedia.org/wiki/File:Falafel_Melt_Wrap_-_We_Love_Falafel_2023-09-27.jpg
+- Jeera Rice: Sonia Goyal, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Jeera-rice.JPG
+- Tea dish: Wagaung, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Laphet_oke.JPG
+- Chicken Sub: Rick Obst, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Dave%27s_Hot_Chicken_and_Jersey_Mike%27s_Subs_by_the_University_of_Oregon_Campus.jpg
+- Caesar Salad: Andy Li, CC0, https://commons.wikimedia.org/wiki/File:Caesar_Salad_-_Purezza_2023-11-22.jpg
+- Chawal dish: Barthateslisa, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kadhi_Chawal_from_India.jpg
+- with Puri: Nizil Shah, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Puri_Sabji_2026_01_WLF.jpg
+- Risotto dish: El Nuevo Doge, CC0, https://commons.wikimedia.org/wiki/File:Risotto,_Mazatl%C3%A1n,_3_de_mayo_de_2023_05.jpg
+- Garlic Bread: Infrogmation, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Garlic_bread_baguettes_2.jpg
+- Orange Juice: Agency of the United States Department of Agriculture Edited Version by: Arad, Public domain, https://commons.wikimedia.org/wiki/File:Orange_juice_1_edit1.jpg
+- Virgin Mojito: Pratishkhedekar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Virgin_Mojito_02.jpg
+- Samosa dish: Title of Work: The Ni'matnama-i Nasir al-Din Shah, Public domain, https://commons.wikimedia.org/wiki/File:Sweets_1.jpg
+- Mirchi Vada: Amit154, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mirchi_Vada_bajji.jpg
+- Namkeen dish: Swati, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Namkeen_jawai.jpg
+- Loaded Cheese Fries: Sannidhishetty, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cheesy_Loaded_Fries_Platter.jpg
+- Nuggets dish: Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:McDonalds-Chicken-McNuggets.jpg
+- Garlic Bread Sticks: Famartin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2021-06-25_12_27_05_A_garlic_bread_stick_at_the_Sbarro_in_the_Fair_Oaks_Mall_in_Fair_Oaks,_Fairfax_County,_Virginia.jpg
+- Chocolate Brownie: JefferySAC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chocolate-brownie-hachatw.jpg
+- Veg Puff: Rijushna Gogoi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chai_and_Veg_Puff.jpg
+- Desserts dish: Gillinder & Sons, CC0, https://commons.wikimedia.org/wiki/File:Dessert_Dish_MET_254842_(cropped).jpg
+- Punjabi: Satdeep Gill, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Darshan_Singh,_Village_Akbarpur_Afghana.jpg
+- Snacks: AlejandroLinaresGarcia, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:SnackfoodRackDF.JPG
+- Bakery: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hahndorf_(AU),_Bakery_Wunderbar_--_2019_--_0680.jpg
+- Beverages dish: Peggy Greb, Public domain, https://commons.wikimedia.org/wiki/File:Pumpkin_Pie.jpg
+- Malpua with Rabri: Ms.ithm, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rabri_Malpua.jpg
+- Veg Dum Biryani: Fatimahope, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dum_veg_biryani_by_fatima.jpg
+- Sambar dish: Photographed & marked by Pratheepps, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Idly_sambar_vada.JPG
+- Thali dish: Billjones94, CC0, https://commons.wikimedia.org/wiki/File:Indian_thali,_fully_vegetarian_rice_dish,_photographed_at_a_hotel_in_New_Market,_Kolkata,_West_Bengal,_India,_October_21,_2023.jpg
+- Jain Thali: Ms Sarah Welch, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Historic_heritage_sites_of_Kerala_with_GPS_coordinates.jpg
+- Combo dish: Mack Male from Edmonton, AB, Canada, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:My_combo_dish_(2949966679).jpg
+- Buttermilk dish: Ezehelm, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Malaysian_fried_squid_with_buttermilk.jpg
+- Chilli Paneer: Marajozkee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chilly_Paneer_01.jpg
+- Salad dish: Jacek Halicki, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Sa%C5%82atka_jarzynowa_(1).jpg
+- Lababdar dish: Tushareats, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_quick_instant_curry_for_everyone_called_Lababdar_Chicken!.jpg
+- Steamed Veg Momos: TAPAS KUMAR HALDER, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Steamed_Momos_-_KOLKATA.jpg
+- Kurkure Momos: Kavaljeet Singh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kurkure_Momos.jpg
+- Paratha dish: Nizil Shah, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Aloo_Paratha_(91787).jpg
+- Lassi dish: Ashpreet.213, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Missi_Roti_With_Achar_And_Lassi....!.jpg
+- Malwa Thali: Niranjan.gohane, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:DalBatiChoorma.jpg
+- Arrabbiata dish: Sannidhishetty, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Penne_Arrabbiata_aug8.jpg
+- Bruschetta: Patrickfarrugia, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_typical_Maltese_bruschetta_with_fresh_Mediterranean_ingredients.jpg
+- Cooler dish: Andries de Coninck, Public domain, https://commons.wikimedia.org/wiki/File:Andries_de_Coninck_-_A_still_life_of_a_pie_on_a_silver_dish.jpg
+- Egg Bhurji Pav: Urniel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Egg_bhurji_with_pav_(bread).jpg
+- Roti dish: Azreey, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Roti_Telur_and_Teh_Tarik.jpg
+- Street Food: hu:User:Totya, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:StreetfoodNY.jpg
+- Burgers dish: Missvain, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Amtrak_Cheeseburger_with_chips_on_California_Zephyr_-_June_2022_-_Sarah_Stierch.jpg
+- Indian dish: Sudharshan Shanmugasundaram, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Curd_Rice.jpg
+- Breakfast: Petar Milošević, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Easter_breakfast_in_Serbia_(close-up).jpg
+- Sandwiches: Diderot's dreams, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Bologna_sandwich.jpg
+- Malwa dish: Unknown, Public domain, https://commons.wikimedia.org/wiki/File:%22Preparation_of_wada_for_the_Sultan_Ghiyath_al-Din,_the_Sultan_of_Mandu._Samosas_being_prepared._Small_inscription_%27sanbusa%27,_samosa._Ghiyath_Shahi_seated_on_a_stool_in_a_garden_is_being_offered_a_dish,_possibly_of_samosas.jpg
+- Pizza Pasta: Giftzwerg 88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pizza%2BPasta_Hechinger_Stra%C3%9Fe_T%C3%BCbingen_01.jpg

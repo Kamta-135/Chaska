@@ -1,0 +1,56 @@
+# Render Blueprint: managed Postgres + the API (Docker) + the web app (Node).  Dashboard → New → Blueprint → pick this repo.
+# The web app can equally be deployed on Vercel (root directory: frontend) – then delete the `chaska-web` service below.
+databases:
+  - name: chaska-db
+    plan: basic-256mb
+    databaseName: chaska
+    user: chaska
+
+services:
+  - type: web
+    name: chaska-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /health
+    envVars:
+      - key: ENV
+        value: production
+      - key: DEMO_MODE
+        value: "false"          # flip to "true" for a public demo instance with seed data + mock payments
+      - key: DATABASE_URL
+        fromDatabase: { name: chaska-db, property: connectionString }   # Render gives postgres:// – the app normalises it to postgresql+psycopg://
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false              # e.g. https://chaska-web.onrender.com,https://chaska.vercel.app
+      - key: PUBLIC_APP_URL
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: RAZORPAY_WEBHOOK_SECRET
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: STORAGE_PROVIDER
+        value: supabase          # Render disks are ephemeral on the free/basic web tiers – keep uploads in Supabase Storage
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+
+  - type: web
+    name: chaska-web
+    runtime: node
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: NEXT_PUBLIC_API_URL
+        sync: false              # https://chaska-api.onrender.com/api/v1
+      - key: API_INTERNAL_URL
+        sync: false              # same URL (or Render's private network address)
+      - key: NEXT_PUBLIC_SITE_URL
+        sync: false
